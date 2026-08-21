@@ -18,7 +18,7 @@
   "hero.sub": "ARIA helps professionals, leaders, organizations, and public institutions work faster — from meetings to institutional knowledge.",
   "hero.cta1": "Explore ARIA",
   "hero.cta2": "See Ecosystem",
-  "hero.trust1": "Launching July 2026",
+  "hero.trust1": "In development · Launching August 2026",
   "hero.trust2": "Built for professionals, leaders & institutions",
 
   "problem.heading": "Why We Built ARIA",
@@ -111,12 +111,12 @@
   "journey.m4.year": "Jun 2026",
   "journey.m4.title": "Knowledge Architecture",
   "journey.m4.desc": "The institutional knowledge architecture behind ARIA is designed.",
-  "journey.m5.year": "Jul 2026",
+  "journey.m5.year": "Jul–Aug 2026",
   "journey.m5.title": "ARIA Development",
-  "journey.m5.desc": "ARIA is built — meeting intelligence, documents, and knowledge.",
-  "journey.m6.year": "Jul 2026",
+  "journey.m5.desc": "ARIA is being built — meeting intelligence, documents, and knowledge.",
+  "journey.m6.year": "Aug 2026",
   "journey.m6.title": "Official Launch",
-  "journey.m6.desc": "ARIA launches publicly as kat.on's flagship product.",
+  "journey.m6.desc": "Planned public launch of ARIA as kat.on's flagship product.",
 
   "homecta.title": "Let's build the future together.",
   "homecta.sub": "We are open to collaboration, partnerships, and pilot programs.",
@@ -185,7 +185,7 @@
   "aria.finalcta.title": "Ready to modernize?",
   "aria.finalcta.sub": "Discover how ARIA can transform your organization's administrative workflows.",
   "aria.finalcta.btn": "Schedule a Demo",
-  "aria.finalcta.badge": "Launching July 2026",
+  "aria.finalcta.badge": "In development · Launching August 2026",
   "aria.finalcta.secondary": "Contact Us",
 
   "aria.dash.label": "Product Interface",
@@ -256,7 +256,7 @@
   "about.tl.m2": "Established the centralized intelligence hub for internal operations.",
   "about.tl.m3": "Development of the flagship AI Executive Assistant begins.",
   "about.tl.m4": "Official launch of the AI-Native Product Studio for the public sector.",
-  "about.tl.m5": "ARIA becomes publicly available. July 2026.",
+  "about.tl.m5": "ARIA becomes publicly available. August 2026.",
 
   "projects.label": "Ecosystem",
   "projects.h1": "Products & Projects",
